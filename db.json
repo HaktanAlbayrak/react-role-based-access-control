@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "permissions": [
+        "view_dashboard",
+        "view_products",
+        "view_product",
+        "delete_product"
+      ]
+    },
+    {
+      "id": "2",
+      "username": "manager",
+      "password": "123456",
+      "role": "manager",
+      "permissions": [
+        "view_dashboard",
+        "view_products",
+        "edit_product"
+      ]
+    },
+    {
+      "id": "3",
+      "username": "user",
+      "password": "123456",
+      "role": "user",
+      "permissions": [
+        "view_dashboard",
+        "view_products"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple iPhone 16",
+      "price": 999.99
+    },
+    {
+      "id": "2",
+      "name": "Apple iPhone 15",
+      "price": 899.99
+    },
+    {
+      "id": "3",
+      "name": "Apple iPhone 14",
+      "price": 799.99
+    }
+  ]
+}
